@@ -136,8 +136,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Roberto Quadrini # blog_name will be displayed in your blog page
+blog_description: Note su Energy AI, Smart Grids, Deterministic Demand-Response e OT Cybersecurity
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -163,10 +163,10 @@ giscus:
   dark_theme: dark # name of the dark color scheme (preferred works well with al-folio dark mode)
   light_theme: light # name of the light color scheme (preferred works well with al-folio light mode)
   emit_metadata: 0
-  lang: en
+  lang: it
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -359,7 +359,7 @@ scholar:
   first_name: [Albert, A.]
 
   style: apa
-  locale: en
+  locale: it
 
   source: /_bibliography/
   bibliography: papers.bib
