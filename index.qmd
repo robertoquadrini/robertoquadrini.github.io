@@ -1,47 +1,47 @@
 ---
 title: "Roberto Quadrini"
-subtitle: "Ricerca applicata, sistemi energetici, governance digitale e simulazioni riproducibili"
+subtitle: "Applied Research in Energy Systems, Digital Governance, and Reproducible Simulation"
 page-layout: full
 toc: false
 ---
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-4}
-![](files/profile.jpg){.img-fluid .rounded-3 alt="Ritratto di Roberto Quadrini"}
+![](files/profile.jpg){.img-fluid .rounded-3 alt="Portrait of Roberto Quadrini"}
 
 **Roberto Quadrini**  
-Ricerca & Sviluppo · Analisi quantitativa · Consulenza tecnico-scientifica
+Applied Research · Quantitative Analysis · Technical-Scientific Advisory
 
 - [ORCID](#) · [Google Scholar](#) · [GitHub](https://github.com/robertoquadrini)
-- [CV (PDF)](files/cv-roberto-quadrini.pdf)
+- [Curriculum Vitae (PDF)](files/cv-roberto-quadrini.pdf)
 :::
 
 ::: {.g-col-12 .g-col-md-8}
-## Profilo di ricerca
+## Research Profile
 
-Lavoro all'intersezione tra modellazione energetica, analisi dei dati e infrastrutture critiche, con attenzione alla riproducibilità computazionale e alla chiarezza regolatoria. Questo spazio raccoglie pubblicazioni, progetti, note metodologiche e anteprime di simulazioni pubblicate su `robertoquadrini.github.io`.
+My work operates at the intersection of energy systems modeling, quantitative data analysis, and critical infrastructure governance, with an emphasis on computational reproducibility and regulatory clarity. This site hosts peer-reviewed and technical outputs, research initiatives, methodological notes, and reproducible simulation previews published at `robertoquadrini.github.io`.
 
-### Aree principali
-* **Transizione e sistemi energetici:** analisi di scenari, bilanci, flessibilità e metriche tecnico-economiche.
-* **Resilienza e sicurezza dei sistemi:** continuità operativa, conformità e valutazione del rischio.
-* **Scienza computazionale riproducibile:** pipeline documentate, controlli di sensibilità e visualizzazioni verificabili.
+### Core Research Areas
+* **Energy Transition and Systems:** scenario modeling, system balances, flexibility mechanisms, and techno-economic metrics.
+* **Infrastructure Resilience and Assurance:** operational continuity, compliance architectures, and risk assessment.
+* **Reproducible Computational Science:** documented pipelines, sensitivity diagnostics, and verifiable visual reporting.
 :::
 :::
 
 ---
 
-## Indicatori di sintesi
+## Summary Overview
 
-| Ambito | Focus | Stato |
+| Domain | Scope | Status |
 | :--- | :--- | :--- |
-| Pubblicazioni | Articoli, report e note tecniche indicizzate | Aggiornato da `publications.xlsx` |
-| Progetti | Attività di ricerca e collaborazioni | Vedi [Grants / Projects](projects.qmd) |
-| Simulazioni | Esperimenti e notebook con `freeze: auto` | Vedi [Posts](posts.qmd) |
+| Publications | Indexed articles, reports, and technical notes | Synchronized via `publications.xlsx` |
+| Research Projects | Collaborative grants and funded initiatives | See [Grants / Projects](projects.qmd) |
+| Simulations | Computational studies with `freeze: auto` | See [Posts](posts.qmd) |
 
 ---
 
-## Evidenze recenti
+## Selected Outputs and Navigation
 
-* **Pubblicazioni:** elenco filtrabile e sincronizzato in [Publications Listing](pub-listing.qmd).
-* **Anteprime tecniche:** note con ipotesi, unità di misura e limiti espliciti in [Posts](posts.qmd).
-* **Contatti istituzionali:** riferimenti e canali di collaborazione in [Contact](contact.qmd).
+* **Indexed Bibliography:** filterable publication record in [Publications Listing](pub-listing.qmd).
+* **Methodological Notes:** technical posts specifying assumptions, units, and model limitations in [Posts](posts.qmd).
+* **Institutional Correspondence:** academic and advisory contact details in [Contact](contact.qmd).
