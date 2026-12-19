@@ -105,7 +105,7 @@ bibliography: references.bib  # Add references.bib to the root folder to enable 
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css: [styles.css, custom.css]
     toc: true
     footnotes-hover: true
     code-copy: true
@@ -117,5 +117,3 @@ format:
     email-obfuscation: javascript
     link-external-filter: '^(?:http:|https:)\/\/robertoquadrini\.github\.io\/custom'
     include-in-header: "files/includes/_academic.qmd"
-
-css: styles.css
