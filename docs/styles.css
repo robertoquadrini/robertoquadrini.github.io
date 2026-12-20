@@ -1,27 +1,166 @@
+/* ==========================================================================
+   IEEE / Springer-inspired Academic Theme Tokens for Quarto
+   ========================================================================== */
+
 :root {
-  --rq-bg: #FAF9F6;
-  --rq-navy: #1E3A5F;
-  --rq-teal: #0F766E;
-  --rq-border: #D9DFD8;
+  --bg-page: #FFFFFF;
+  --bg-surface: #F7F8FA;
+  --text-primary: #1A1D20;
+  --text-secondary: #4A5568;
+  --accent-ieee: #00629B;
+  --accent-springer: #1B4D89;
+  --border-subtle: #DCE2E8;
+
+  --font-sans: "Inter", "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Source Serif 4", "IBM Plex Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --measure-text: 76ch;
+  --radius-sm: 4px;
 }
 
-body {
-  background-color: var(--rq-bg);
+/* Base typography & surfaces */
+html, body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, .navbar-brand {
-  color: var(--rq-navy);
+#quarto-content main {
+  max-width: var(--measure-text);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--text-primary);
   letter-spacing: -0.01em;
+  line-height: 1.25;
+  margin-top: 1.8rem;
 }
 
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.45rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Links & IEEE/Springer accents */
 a {
-  color: var(--rq-teal);
+  color: var(--accent-ieee);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
 
-table, .listing-table, .kpi-value {
-  font-variant-numeric: tabular-nums;
+a:hover, a:focus {
+  color: var(--accent-springer);
+  text-decoration: underline;
 }
 
-.callout, .card {
-  border-color: var(--rq-border);
-}/* css styles */
+/* Navbar */
+.navbar {
+  background-color: var(--bg-page) !important;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.navbar-brand, .nav-link {
+  color: var(--text-primary) !important;
+  font-weight: 500;
+}
+
+.nav-link.active, .nav-link:hover {
+  color: var(--accent-ieee) !important;
+}
+
+/* Captions, metadata & academic tables */
+.figure-caption, .table-caption, .listing-meta, .quarto-title-meta {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid var(--accent-springer);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.94rem;
+}
+
+th, td {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.55rem 0.7rem;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Callouts & BibTeX / Simulation parameter blocks */
+div.callout {
+  background-color: var(--bg-surface);
+  border-left: 3px solid var(--accent-ieee);
+  border-top: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+pre, code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+
+pre {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+}
+
+/* Status badges for papers / pre-prints / simulations */
+.badge-pub, .badge-preprint, .badge-sim {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.badge-pub {
+  background-color: #EBF4FA;
+  color: var(--accent-ieee);
+  border-color: #B8D7EA;
+}
+
+.badge-preprint {
+  background-color: #EDF2F8;
+  color: var(--accent-springer);
+  border-color: #C2D1E3;
+}
+
+.badge-sim {
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+/* Footer */
+.nav-footer {
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+}
