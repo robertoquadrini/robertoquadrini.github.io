@@ -1,33 +1,30 @@
-/* Inline block for altmetric badges, will keep the badges in the same line */
-span.__dimensions_badge_embed__, div.altmetric-embed {
-  display: inline-flex;
-  vertical-align: middle;
+/* Allarga il contenitore principale della home in Quarto */
+#quarto-content.page-columns,
+.page-layout-full main.content,
+.page-layout-full .grid {
+  max-width: min(1440px, 94vw);
+  margin-left: auto;
+  margin-right: auto;
 }
 
-:root {
-  --rq-bg: #FAF9F6;
-  --rq-navy: #1E3A5F;
-  --rq-teal: #0F766E;
-  --rq-border: #D9DFD8;
+/* Respiro tra colonna sinistra (foto/link) e colonna destra */
+.page-layout-full .grid {
+  column-gap: clamp(2rem, 4vw, 4.5rem);
+  row-gap: 1.75rem;
 }
 
-body {
-  background-color: var(--rq-bg);
+/* Testo giustificato (solo su desktop per evitare spaziature irregolari su mobile) */
+@media (min-width: 768px) {
+  main.content p,
+  main.content li {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+  }
 }
 
-h1, h2, h3, .navbar-brand {
-  color: var(--rq-navy);
-  letter-spacing: -0.01em;
-}
-
-a {
-  color: var(--rq-teal);
-}
-
-table, .listing-table, .kpi-value {
-  font-variant-numeric: tabular-nums;
-}
-
-.callout, .card {
-  border-color: var(--rq-border);
+/* Evita che la tabella si schiacci o vada in overflow */
+main.content table {
+  width: 100%;
+  table-layout: auto;
 }
