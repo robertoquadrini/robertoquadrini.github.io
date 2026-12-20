@@ -1,6 +1,6 @@
 ---
 title: "Roberto Quadrini"
-subtitle: "Applied Research in Energy Systems, Digital Governance, and Reproducible Simulation"
+subtitle: Principal Scientist · Energy AI, Grid Flexibility & Deterministic DR
 page-layout: full
 toc: false
 ---
