@@ -5,18 +5,18 @@ page-layout: full
 toc: false
 ---
 
-::: {.grid}
-::: {.g-col-12 .g-col-md-4}
+::: {.grid .home-grid}
+::: {.g-col-12 .g-col-md-3 .home-sidebar}
 ![](files/profiles/RQ-Profile.png){.img-fluid .rounded-3 alt="Portrait of Roberto Quadrini"}
 
 **Roberto Quadrini**  
-Applied Research · Quantitative Analysis · Technical-Scientific Advisory
+Executive Director & Principal Scientist · Energy AI & DDR
 
 - [ORCID](#) · [Google Scholar](#) · [GitHub](https://github.com/robertoquadrini)
 - [Curriculum Vitae (PDF)](files/cv-roberto-quadrini.pdf)
 :::
 
-::: {.g-col-12 .g-col-md-8}
+::: {.g-col-12 .g-col-md-9 .home-main}
 ## Research Profile
 
 My work operates at the intersection of energy systems modeling, quantitative data analysis, and critical infrastructure governance, with an emphasis on computational reproducibility and regulatory clarity. This site hosts peer-reviewed and technical outputs, research initiatives, methodological notes, and reproducible simulation previews published at `robertoquadrini.github.io`.
