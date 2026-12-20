@@ -9,8 +9,6 @@ toc: false
 ::: {.g-col-12 .g-col-md-3 .home-sidebar}
 ![](files/profiles/RQ-Profile.png){.img-fluid .rounded-3 alt="Portrait of Roberto Quadrini"}
 
-### **Roberto Quadrini**  
-### Executive Director & Principal Scientist · Energy AI & DDR
 
 - [ORCID](#) · [Google Scholar](#) · [GitHub](https://github.com/robertoquadrini)
 - [Curriculum Vitae (PDF)](files/cv-roberto-quadrini.pdf)
