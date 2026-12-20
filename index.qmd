@@ -1,6 +1,6 @@
 ---
 title: "Roberto Quadrini"
-subtitle: Principal Scientist | Energy AI | Grid Flexibility & Deterministic Demand Response
+subtitle: Principal Scientist · Energy AI | Grid Flexibility | Deterministic Demand Response
 page-layout: full
 toc: false
 ---
