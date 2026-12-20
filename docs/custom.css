@@ -1,33 +1,39 @@
-/* Inline block for altmetric badges, will keep the badges in the same line */
-span.__dimensions_badge_embed__, div.altmetric-embed {
-  display: inline-flex;
-  vertical-align: middle;
+/* Rimuove il binario destro di Quarto/Bootstrap su page-layout: full */
+.page-layout-full #quarto-content,
+.page-layout-full main.content,
+.page-layout-full .home-grid {
+  width: 100%;
+  max-width: min(1680px, 97vw);
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: clamp(0.75rem, 2vw, 2rem);
 }
 
-:root {
-  --rq-bg: #FAF9F6;
-  --rq-navy: #1E3A5F;
-  --rq-teal: #0F766E;
-  --rq-border: #D9DFD8;
+/* Forza la colonna destra a riempire tutto lo spazio residuo */
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  column-gap: clamp(2rem, 3.5vw, 4rem);
+  align-items: start;
 }
 
-body {
-  background-color: var(--rq-bg);
+@media (max-width: 767px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
-h1, h2, h3, .navbar-brand {
-  color: var(--rq-navy);
-  letter-spacing: -0.01em;
+/* Giustificato solo sul corpo principale, evitando spaziature eccessive nei titoli/liste brevi */
+@media (min-width: 768px) {
+  .home-main > p {
+    text-align: justify;
+    text-justify: inter-word;
+  }
 }
 
-a {
-  color: var(--rq-teal);
-}
-
-table, .listing-table, .kpi-value {
-  font-variant-numeric: tabular-nums;
-}
-
-.callout, .card {
-  border-color: var(--rq-border);
+/* Tabella a piena larghezza senza compressione */
+.home-main table,
+main.content table {
+  width: 100%;
+  table-layout: fixed;
 }
