@@ -7,7 +7,7 @@ toc: false
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-4}
-![](files/profile.jpg){.img-fluid .rounded-3 alt="Portrait of Roberto Quadrini"}
+![](files/profiles/RQ-Profile.png){.img-fluid .rounded-3 alt="Portrait of Roberto Quadrini"}
 
 **Roberto Quadrini**  
 Applied Research · Quantitative Analysis · Technical-Scientific Advisory
